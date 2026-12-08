@@ -1,0 +1,115 @@
+body{
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: #f5f5f5;
+}
+
+.heading{
+  text-align: center;
+  color: #000;
+  font-weight: 900;
+  font-size: 50px;
+  margin-top: 30px;
+}
+
+.main{
+  width: 40%;
+  height: auto;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  margin: 30px auto;
+  background-color: #ffff;
+  box-shadow: 2px 2px 15px  #7876765d;
+  border-radius: 15px;
+  padding-bottom: 30px;
+  border: 3px solid #cbd3de;
+}
+
+.color-input{
+  width: 80%;
+  height: 30px;
+  border-radius: 10px;
+  border: 3px solid #cbd3de;
+  margin-top: 20px;
+  padding: 12px;
+}
+
+.color-input:focus{
+  outline: none;
+  border: 3px solid #cbd3de;
+}
+
+.color{
+  width: 85%;
+  height: 200px;
+  margin-top: 20px;
+  border-radius: 10px;
+
+}
+
+.para{
+  font-size: 35px;
+  font-weight: 700;
+  letter-spacing: 2px;
+}
+
+
+/*                       ریسپانسو                  */
+
+
+@media (max-width: 768px) {
+  .heading {
+    font-size: 40px;
+  }
+
+  .main {
+    width: 65%;
+  }
+
+  .color-input {
+    width: 75%;
+  }
+
+  .color {
+    width: 85%;
+    height: 180px;
+  }
+
+  .para {
+    font-size: 18px;
+    word-spacing: 10px;
+  }
+}
+
+
+@media (max-width: 480px) {
+  .heading {
+    font-size: 30px;
+    margin-top: 20px;
+  }
+
+  .main {
+    width: 90%;
+    margin: 20px auto;
+    padding-bottom: 20px;
+  }
+
+  .color-input {
+    width: 75%;
+    height: 25px;
+    padding: 10px;
+  }
+
+  .color {
+    width: 85%;
+    height: 150px;
+  }
+
+  .para {
+    font-size: 15px;
+    word-spacing: 5px;
+  }
+}
